@@ -27,12 +27,12 @@
 | [Дополнительная спецификация](Additional-Specification) | Нефункциональные требования |
 | [Схема базы данных](Database-Schema) | ERD и SQL-скрипт |
 | [Kanban-доска](Kanban) | Управление задачами команды |
-| [Репозиторий проекта](https://github.com/korotkevich-team/autopark) | Исходный код |
+| [Репозиторий проекта](https://github.com/vannishh/tpmp-lab4) | Исходный код |
 
 ---
 
 ## Ссылки
 
-- 📦 [Репозиторий с кодом](https://github.com/korotkevich-team/autopark)
-- 🌐 [GitHub Pages](https://korotkevich-team.github.io/autopark/)
-- ✅ [CI/CD — GitHub Actions](https://github.com/korotkevich-team/autopark/actions)
+- 📦 [Репозиторий с кодом](https://github.com/vannishh/tpmp-lab4)
+- 🌐 [GitHub Pages](https://vannishh.github.io/tpmp-lab4/)
+- ✅ [CI/CD — GitHub Actions](https://github.com/vannishh/tpmp-lab4/actions)
