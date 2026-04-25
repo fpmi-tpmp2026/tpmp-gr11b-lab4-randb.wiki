@@ -36,3 +36,4 @@
 - 📦 [Репозиторий с кодом](https://github.com/vannishh/tpmp-lab4)
 - 🌐 [GitHub Pages](https://vannishh.github.io/tpmp-lab4/)
 - ✅ [CI/CD — GitHub Actions](https://github.com/vannishh/tpmp-lab4/actions)
+- 📺 [Презентация проекта](https://disk.yandex.by/i/UGJ7_A7ygXmxzw)
